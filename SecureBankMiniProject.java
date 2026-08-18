@@ -33,7 +33,7 @@ public class SecureBankMiniProject {
         jordanAccount.deposit(125.00);
         alexAccount.withdraw(300.00);
 
-        // Challenge: another deposit and withdrawal.
+        // Challenge: another deposit and withdrawal
         israelAccount.deposit(400.00);
         israelAccount.withdraw(150.00);
 
@@ -42,21 +42,21 @@ public class SecureBankMiniProject {
                 .sorted((a, b) -> a.getAccountNumber().compareTo(b.getAccountNumber()))
                 .forEach(System.out::println);
 
-        // Challenge: change the minimum from $1,000 to $2,000.
+        // Challenge: change the minimum from $1,000 to $2,000
         System.out.println("\n=== ACCOUNTS WITH $2,000+ ===");
         bank.findAccountsWithBalanceAtLeast(2_000.00)
                 .forEach(System.out::println);
 
-        // Challenge: find accounts by customer name.
+        // Challenge: find accounts by customer name
         System.out.println("\n=== ACCOUNTS OWNED BY ISRAEL WELDESALASSIE ===");
         bank.findAccountsByCustomerName("Israel Weldesalassie")
                 .forEach(System.out::println);
 
-        // Challenge: total current balance across all accounts.
+        // Challenge: total current balance across all accounts
         System.out.printf("%nTotal current bank balance: $%.2f%n",
                 bank.getTotalCurrentBalance());
 
-        // Challenge: invalid deposit with exception handling.
+        // Challenge: invalid deposit with exception handling
         System.out.println("\n=== INVALID DEPOSIT TEST ===");
         try {
             mayaAccount.deposit(-50.00);
@@ -64,7 +64,7 @@ public class SecureBankMiniProject {
             System.out.println("Transaction rejected: " + exception.getMessage());
         }
 
-        // Challenge: transfer using the existing withdraw and deposit methods.
+        // Challenge: transfer using the existing withdraw and deposit methods
         System.out.println("\n=== TRANSFER TEST ===");
         try {
             bank.transfer(mayaAccount, jordanAccount, 200.00);
@@ -75,11 +75,11 @@ public class SecureBankMiniProject {
             System.out.println("Transfer rejected: " + exception.getMessage());
         }
 
-        // Challenge: stream-filter only withdrawals for one account.
+        // Challenge: stream-filter only withdrawals for one account
         System.out.println("\n=== ISRAEL'S WITHDRAWALS ===");
         bank.findWithdrawals(israelAccount).forEach(System.out::println);
 
-        // Challenge: save statements for every account.
+        // Challenge: save statements for every account
         System.out.println("\n=== SAVING ALL STATEMENTS ===");
         bank.getAllAccounts().forEach(account -> {
             String fileName = "statements/" + account.getAccountNumber() + ".txt";
