@@ -1,0 +1,8 @@
+SECUREBANK ACCOUNT STATEMENT
+Account: ACC-1002
+Owner: Jordan Lee
+Current Balance: $925.00
+------------------------------
+OPEN | $600.00 | Opening balance
+DEPOSIT | $125.00 | Customer deposit
+DEPOSIT | $200.00 | Transfer from ACC-1001

@@ -1,0 +1,8 @@
+SECUREBANK ACCOUNT STATEMENT
+Account: ACC-1001
+Owner: Maya Patel
+Current Balance: $1550.00
+------------------------------
+OPEN | $1500.00 | Opening balance
+DEPOSIT | $250.00 | Customer deposit
+WITHDRAW | $200.00 | Transfer to ACC-1002

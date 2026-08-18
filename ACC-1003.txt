@@ -1,0 +1,7 @@
+SECUREBANK ACCOUNT STATEMENT
+Account: ACC-1003
+Owner: Alex Rivera
+Current Balance: $2200.00
+------------------------------
+OPEN | $2500.00 | Opening balance
+WITHDRAW | $300.00 | Customer withdrawal
