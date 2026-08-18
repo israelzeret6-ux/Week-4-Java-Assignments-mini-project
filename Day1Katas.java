@@ -1,14 +1,3 @@
-import java.util.ArrayList;
-import java.util.Comparator;
-import java.util.HashMap;
-import java.util.HashSet;
-import java.util.LinkedHashSet;
-import java.util.List;
-import java.util.Map;
-import java.util.Set;
-import java.util.stream.Collectors;
-import java.util.stream.IntStream;
-
 public class Day1Katas {
 
     public static void main(String[] args) {
@@ -25,7 +14,7 @@ public class Day1Katas {
         runDuplicateDetector();
     }
 
-    // Kata 1: no explicit for-loop is used.
+    // Kata 1: no explicit for loop is used
     private static void runFizzBuzz() {
         IntStream.rangeClosed(1, 100)
                 .mapToObj(number -> {
@@ -43,7 +32,7 @@ public class Day1Katas {
                 .forEach(System.out::println);
     }
 
-    // Kata 2: count with a Map, then use a stream to print the top three.
+    // Kata 2: count with a Map  then use a stream to print the top three
     private static void runWordFrequencyCounter() {
         List<String> words = List.of(
                 "transfer", "deposit", "payment", "transfer", "withdrawal",
@@ -62,7 +51,7 @@ public class Day1Katas {
                         System.out.println(entry.getKey() + ": " + entry.getValue()));
     }
 
-    // Kata 3: filter, sort, limit, and map to holder names.
+    // Kata 3: filter, sort, limit, and map to holder names 
     private static void runTopAccountHolders() {
         List<Account> accounts = new ArrayList<>(List.of(
                 new Account("ACC-1001", "Maya Patel", 9_250.00),
